@@ -1,0 +1,15 @@
+[package]
+name = "quantum_chain"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Post-Quantum Signatures (Dilithium, SPHINCS+, etc.)
+oqs = "0.9.0" 
+# SHA-3 for Quantum-Resistant Hashing
+sha3 = "0.10.8"
+# Serialization for Block data
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = "0.4"
+hex = "0.4"
